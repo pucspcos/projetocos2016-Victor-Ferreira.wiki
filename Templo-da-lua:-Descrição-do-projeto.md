@@ -7,3 +7,5 @@ Descrição: Anabel mora em Atenas, Grécia. Ela precisa passar por um teste atr
 O jogo é um projeto do curso de Tecnologia em Jogos Digitais da Pontifícia Universidade Católica - SP. O jogo será desenvolvido pelo aluno Victor de Barros Ferreira.
 Disciplina: Comunidades open-source em estruturação de projeto de games.
 Professor: Mario Madureira Fontes.
+
+Página do Projeto: https://pucspcos.github.io/projetocos2016-Victor-Ferreira/
